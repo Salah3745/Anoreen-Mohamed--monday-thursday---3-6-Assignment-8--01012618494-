@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What's For Dinner</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<!-- NAVBAR -->
+
+<nav class="main-navbar">
+  <div class="nav-left">
+    <div class="nav-icon">
+      <i class="fa-solid fa-utensils"></i>
+    </div>
+    <div class="nav-texts">
+      <h2>What's For Dinner</h2>
+      <p>Your daily meal inspiration</p>
+    </div>
+  </div>
+
+  <div class="nav-right">
+    <i class="fa-regular fa-bookmark"></i>
+    <i class="fa-solid fa-clock-rotate-left"></i>
+    <i class="fa-solid fa-gear"></i>
+    <img class="avatar" src="images/avatar.png" alt="profile">
+  </div>
+</nav>
+
+
+ <!--card-->
+<div class="container">
+
+ <div class="recipe-card">
+
+  <!-- Left Image -->
+  <div class="recipe-img">
+  <span class="rating">
+    <i class="fa-solid fa-star"></i> 4.5 <small>(189 reviews)</small>
+  </span>
+
+  <img src="images/Caprese Sandwich.png" alt="Caprese Sandwich">
+
+  <!-- EXTRA INFO — NOW UNDER THE IMAGE -->
+  <div class="extra-info under-image">
+
+    <div class="info-box">
+      <i class="fa-regular fa-clock"></i>
+      <div>
+        <p class="info-title">Prep Time</p>
+        <p class="info-value"><span id="prep-time">15</span> min</p>
+      </div>
+    </div>
+
+    <div class="info-box">
+      <i class="fa-solid fa-fire-burner"></i>
+      <div>
+        <p class="info-title">Cook Time</p>
+        <p class="info-value"><span id="cook-time">20</span> min</p>
+      </div>
+    </div>
+
+    <div class="info-box">
+      <i class="fa-solid fa-users"></i>
+      <div>
+        <p class="info-title">Servings</p>
+        <p class="info-value"><span id="servings">4</span> people</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+  <!-- Right Content -->
+  <div class="recipe-content">
+
+    <div class="tags">
+    </div>
+
+    <h1 class="recipe-title">Caprese Sandwich</h1>
+    <p class="recipe-subtitle">Fresh Italian sandwich with mozzarella, tomato, and basil</p>
+
+    <div class="recipe-tabs">
+      <button class="tab active" data-tab="ingredients">
+        <i class="fa-solid fa-list"></i> Ingredients
+      </button>
+      <button class="tab" data-tab="instructions">
+        <i class="fa-solid fa-book-open"></i> Instructions
+      </button>
+      <button class="tab" data-tab="nutrition">
+        <i class="fa-solid fa-chart-pie"></i> Nutrition
+      </button>
+      <button class="tab" data-tab="tips">
+        <i class="fa-solid fa-lightbulb"></i> Chef’s Tips
+      </button>
+    </div>
+    <div class="tab-content" id="instructions">
+      <ul class="instructions-list"></ul>
+    </div>
+
+
+    <!-- Ingredients Box -->
+    <div class="tab-content active" id="ingredients">
+      <ul class="ingredient-list">
+        <li><span>1</span> 1 ciabatta bread</li>
+        <li><span>2</span> 200g fresh mozzarella, sliced</li>
+        <li><span>3</span> 2 large tomatoes, sliced</li>
+        <li><span>4</span> Fresh basil leaves</li>
+        <li><span>5</span> 3 tablespoons pesto</li>
+        <li><span>6</span> 2 tablespoons balsamic glaze</li>
+        <li><span>7</span> Olive oil</li>
+        <li><span>8</span> Salt and pepper</li>
+      </ul>
+    </div>
+    <!--nutrition-->
+    <div class="tab-content" id="nutrition">
+       <div class="nutrition-grid">
+
+  <div class="nutri-card">
+    <i class="fa-solid fa-fire" style="color: #f55510;"></i>
+    <span class="nutri-title">Calories</span>
+    <span class="nutri-value">650 kcal</span>
+  </div>
+
+  <div class="nutri-card">
+    <i class="fa-solid fa-dumbbell" style="color: #155dfc;"></i>
+    <span class="nutri-title">Protein</span>
+    <span class="nutri-value">38g</span>
+  </div>
+
+  <div class="nutri-card">
+    <i class="fa-solid fa-wheat-awn" style="color: #eac971;"></i>
+    <span class="nutri-title">Carbohydrates</span>
+    <span class="nutri-value">42g</span>
+  </div>
+
+  <div class="nutri-card">
+    <i class="fa-solid fa-droplet" style="color: #e7000b;"></i>
+    <span class="nutri-title">Fat</span>
+    <span class="nutri-value">35g</span>
+  </div>
+
+  <div class="nutri-card">
+    <i class="fa-solid fa-seedling" style="color: #00a63e;"></i>
+    <span class="nutri-title">Fiber</span>
+    <span class="nutri-value">2g</span>
+  </div>
+
+  <div class="nutri-card">
+    <i class="fa-solid fa-cube" style="color: #e60076;"></i>
+    <span class="nutri-title">Sodium</span>
+    <span class="nutri-value">920mg</span>
+  </div>
+
+</div>
+    </div>
+    <!-- Chef's Tips -->
+<div class="tab-content" id="tips">
+  <ul class="tips-list"></ul>
+</div>
+
+
+   
+    
+
+    <button class="btn-random">
+      <i class="fa-solid fa-rotate-right"></i> Try Another Recipe
+    </button>
+
+  </div>
+</div>
+</div>
+
+  <script src="js/meals.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>
